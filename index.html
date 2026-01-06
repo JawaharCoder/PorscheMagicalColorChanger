@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Porsche 911 992 Car - Magical Color Changer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100dvh;
+      background: linear-gradient(135deg, #0a0a15, #1a1a2e);
+      color: #fff;
+      font-family: system-ui, -apple-system, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2vw;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 5vw, 2.6rem);
+      margin: 3vh 0 2vh;
+      text-shadow: 0 0 12px rgba(255, 215, 0, 0.5);
+      text-align: center;
+    }
+
+    .car-container {
+      position: relative;
+      width: 94vmin;
+      max-width: 1100px;
+      aspect-ratio: 16 / 10;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 70px rgba(0,0,0,0.85);
+      background: #000;
+    }
+
+    .car-layer {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      transition: opacity 4s ease-in-out;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .car-layer.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .controls {
+      margin-top: 5vh;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3vw;
+      justify-content: center;
+      max-width: 100%;
+    }
+
+    button {
+      width: clamp(90px, 22vmin, 140px);
+      aspect-ratio: 1;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.6);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      touch-action: manipulation;
+    }
+
+    button:hover,
+    button:active {
+      transform: scale(1.12);
+      box-shadow: 0 10px 35px rgba(255,255,255,0.25);
+    }
+
+    @media (max-width: 600px) {
+      .controls {
+        gap: 4vw;
+      }
+      h1 {
+        margin-bottom: 1.5vh;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>✨ Porsche 911 Car Color Magic ✨</h1>
+
+  <div class="car-container">
+    <!-- Main car images - full brightness, no dimming -->
+    <div class="car-layer active" data-color="guardsred"    style="background-image: url('guardsred.jpg');"></div>
+    <div class="car-layer" data-color="luganoblue"   style="background-image: url('luganoblue.jpg');"></div>
+    <div class="car-layer" data-color="provence"     style="background-image: url('provence.jpg');"></div>
+    <div class="car-layer" data-color="yellowmetallic" style="background-image: url('yellowmetallic.jpg');"></div>
+    <div class="car-layer" data-color="carminered"   style="background-image: url('carminered.jpg');"></div>
+    <div class="car-layer" data-color="bluemetallic" style="background-image: url('bluemetallic.jpg');"></div>
+  </div>
+
+  <div class="controls">
+    <button style="background-image: url('guardsred_color.jpg');"    onclick="changeColor('guardsred')"></button>
+    <button style="background-image: url('luganoblue_color.jpg');"   onclick="changeColor('luganoblue')"></button>
+    <button style="background-image: url('provence_color.jpg');"     onclick="changeColor('provence')"></button>
+    <button style="background-image: url('yellowmetallic_color.jpg');" onclick="changeColor('yellowmetallic')"></button>
+    <button style="background-image: url('carminered_color.jpg');"   onclick="changeColor('carminered')"></button>
+    <button style="background-image: url('bluemetallic_color.jpg');" onclick="changeColor('bluemetallic')"></button>
+  </div>
+
+  <script>
+    function changeColor(color) {
+      document.querySelectorAll('.car-layer').forEach(layer => {
+        layer.classList.remove('active');
+        if (layer.dataset.color === color) {
+          layer.classList.add('active');
+        }
+      });
+    }
+
+    // Optional: auto-start with Guards Red (already active in HTML)
+  </script>
+
+</body>
+</html>
