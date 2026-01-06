@@ -2,7 +2,7 @@
 
 A beautiful, mobile-responsive single-page web app that lets you **magically transform** the Porsche 911 (992) between six stunning factory colors with smooth crossfade transitions.
 
-https://github.com/YOUR-USERNAME/porsche-911-color-magic
+[https://github.com/JawaharCoder/PorscheMagicalColorChanger](https://github.com/JawaharCoder/PorscheMagicalColorChanger)
 
 ## Features
 
@@ -23,7 +23,7 @@ https://github.com/YOUR-USERNAME/porsche-911-color-magic
 ![Color transition preview](preview.gif)  
 *(replace with actual GIF/video screenshot of the transitions)*
 
-Live demo: [https://yourusername.github.io/porsche-911-color-magic/](https://yourusername.github.io/porsche-911-color-magic/)  
+Live demo: [https://jawaharcoder.github.io/PorscheMagicalColorChanger/](https://jawaharcoder.github.io/PorscheMagicalColorChanger/)  
 *(or add Netlify/Vercel link once deployed)*
 
 ## Technologies
@@ -78,5 +78,6 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 - All car photography enthusiasts who share high-quality reference images
 
 Made with ❤️ for Porsche lovers & web tinkerers
+
 
 Happy shifting colors! 🏎️✨
